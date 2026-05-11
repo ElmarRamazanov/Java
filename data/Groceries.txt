@@ -1,0 +1,30 @@
+P3000, StudentID_22112363_Groceries, 2.01
+P3001, Wireless Mouse, 33.58
+P3002, USB Cable, 23.24
+P3003, Notebook, 61.91
+P3004, Water Bottle, 8.21
+P3005, Backpack, 91.92
+P3006, Oatmeal, 17.78
+P3007, Nuts Mix, 38.25
+P3008, Mineral Water, 32.25
+P3009, Rice, 96.6
+P3010, Chickpeas, 11.32
+P3011, Coffee Beans, 38.35
+P3012, Tomato Sauce, 43.1
+P3013, Sparkling Water, 89.35
+P3014, Cereal, 99.4
+P3015, Bread, 49.65
+P3016, Orange Juice, 55.43
+P3017, Pasta, 60.59
+P3018, Dark Chocolate, 118.93
+P3019, Frozen Pizza, 54.24
+P3020, Tea Bags, 14.89
+P3021, Sugar, 29.61
+P3022, Honey, 29.03
+P3023, Tuna Can, 114.86
+P3024, Salt, 47.74
+P3025, Granola Bar, 99.65
+P3026, Green Tea, 109.11
+P3027, Flour, 87.23
+P3028, Eggs, 111.64
+P3029, Black Pepper, 83.38

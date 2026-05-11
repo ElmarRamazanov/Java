@@ -1,0 +1,30 @@
+P2000, StudentID_22112363_Clothing, 1.01
+P2001, Wireless Mouse, 88.0
+P2002, USB Cable, 95.78
+P2003, Notebook, 56.97
+P2004, Water Bottle, 38.53
+P2005, Backpack, 44.72
+P2006, Leather Wallet, 108.46
+P2007, Leggings, 112.94
+P2008, Coat, 41.86
+P2009, Sneakers, 24.69
+P2010, Vest, 38.75
+P2011, Blazer, 115.76
+P2012, Jeans, 94.39
+P2013, Raincoat, 113.84
+P2014, Swimwear, 33.57
+P2015, Tracksuit, 17.82
+P2016, Skirt, 69.0
+P2017, Tie, 73.97
+P2018, Umbrella, 99.02
+P2019, Belt, 92.15
+P2020, Jacket, 44.71
+P2021, Windbreaker, 38.78
+P2022, Dress, 40.77
+P2023, Polo Shirt, 63.46
+P2024, Sports Bra, 7.48
+P2025, Tank Top, 97.18
+P2026, Running Shoes, 116.21
+P2027, Slippers, 42.23
+P2028, Sweater, 93.77
+P2029, Sandals, 42.98

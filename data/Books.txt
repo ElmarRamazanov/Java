@@ -1,0 +1,30 @@
+P4000, StudentID_22112363_Books, 3.01
+P4001, Wireless Mouse, 82.63
+P4002, USB Cable, 58.41
+P4003, Notebook, 65.31
+P4004, Water Bottle, 58.55
+P4005, Backpack, 69.8
+P4006, Physics II, 3.88
+P4007, Networking Lab Manual, 59.1
+P4008, Physics Basics, 104.59
+P4009, English Literature, 80.73
+P4010, Business Analytics, 80.09
+P4011, Systems Analysis, 43.44
+P4012, Digital Logic, 122.05
+P4013, Computer Networks, 43.21
+P4014, Programming in Java, 36.12
+P4015, History of Science, 50.87
+P4016, Machine Learning, 70.12
+P4017, Project Management, 116.18
+P4018, Java Fundamentals, 79.61
+P4019, Microprocessors, 79.9
+P4020, Database Design, 52.28
+P4021, Data Structures, 41.56
+P4022, Compiler Design, 55.8
+P4023, Calculus I, 94.07
+P4024, Cyber Security, 81.06
+P4025, Programming in Python, 59.83
+P4026, Linear Algebra, 54.54
+P4027, Design Patterns, 31.54
+P4028, Mobile App Design, 98.93
+P4029, Operating Systems, 75.96

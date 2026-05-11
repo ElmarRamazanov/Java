@@ -1,0 +1,30 @@
+P1000, StudentID_22112363_Electronics, 0.01
+P1001, Wireless Mouse, 71.63
+P1002, USB Cable, 55.81
+P1003, Notebook, 59.08
+P1004, Water Bottle, 87.42
+P1005, Backpack, 9.0
+P1006, Gaming Mouse, 20.77
+P1007, Wireless Charger, 57.09
+P1008, Desk Fan, 39.66
+P1009, Smart Watch, 121.42
+P1010, Microphone, 109.54
+P1011, Action Camera, 31.15
+P1012, USB Hub, 95.4
+P1013, Power Bank, 70.72
+P1014, Flash Drive, 77.0
+P1015, Smartphone Case, 27.63
+P1016, Smart Bulb, 96.53
+P1017, Bluetooth Speaker, 42.74
+P1018, VR Headset, 108.19
+P1019, Ethernet Cable, 35.42
+P1020, Audio Splitter, 62.61
+P1021, Portable SSD, 64.84
+P1022, Car Charger, 44.31
+P1023, Mini PC, 66.88
+P1024, Router, 84.0
+P1025, Charging Dock, 15.64
+P1026, HDMI Cable, 94.49
+P1027, LED Strip, 53.94
+P1028, Mechanical Keyboard, 27.24
+P1029, Laser Pointer, 21.83
